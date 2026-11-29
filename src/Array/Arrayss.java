@@ -44,6 +44,8 @@ public class Arrayss {
        return -1;
     }
 
+
+
 // a={3,7,8,9,13,22}  f=0  l=5   s=13
     public int binarySearch(int []a, int findex, int lindex,int svalue){
         while (findex<=lindex) {
